@@ -1,0 +1,33 @@
+{
+  "dataset": "Sand AI MAGI-2.5 API Multi-Platform Pricing & Production Latency Benchmark",
+  "license": "CC-BY-4.0",
+  "checkedAt": "2026-12-30",
+  "liveSource": "https://brioi.com/pricing/magi-2-5.json",
+  "calculator": "https://brioi.com/en/tools/magi-2-5-cost-calculator/",
+  "firstPartyTelemetry": {
+    "source": "https://brioi.com/status/assets/recent-requests.json",
+    "group": "MAGI",
+    "measuredAt": "2026-12-30",
+    "sampleSize": 6,
+    "successCount": 6,
+    "successRatePct": 100.0,
+    "medianCompletionSec": 258.5,
+    "minCompletionSec": 195,
+    "maxCompletionSec": 347,
+    "samplesSec": [195, 258, 258, 259, 260, 347]
+  },
+  "providers": [
+    { "id": "brioi-magi", "name": "Brioi (MAGI group)", "outputUsdPerSec": 0.0735, "refVideoMultiplier": 1.6, "refVideoInputUsdPerSec": 0, "autoRefundOnFailure": true },
+    { "id": "poyo", "name": "PoYo API", "outputUsdPerSec": 0.08, "refVideoInputUsdPerSec": 0, "notes": "16 cr/s base; ~$0.0762/s @ $500 top-up, ~$0.0727/s @ $1,250" },
+    { "id": "evolink", "name": "EvoLink API", "outputUsdPerSec": 0.08, "refVideoInputUsdPerSec": 0.05 },
+    { "id": "muapi", "name": "Muapi API", "outputUsdPerSec": 0.1, "refVideoInputUsdPerSec": 0.07 },
+    { "id": "higgsfield", "name": "Higgsfield Web Plus", "outputUsdPerSec": 0.786, "refVideoInputUsdPerSec": 0, "notes": "~80 credits (~$3.93) / 5s; web-only Edit/Extend UI" },
+    { "id": "kie", "name": "Kie.ai", "outputUsdPerSec": null, "refVideoInputUsdPerSec": null, "notes": "Directory-listed; dynamic credits" }
+  ],
+  "scenarios": [
+    { "id": "5s-standard", "outputSec": 5, "refVideoSec": 0, "brioiMagiUsd": 0.3675, "poyoUsd": 0.4, "evolinkUsd": 0.4, "muapiUsd": 0.5, "higgsfieldUsd": 3.93 },
+    { "id": "5s-plus-30s-ref", "outputSec": 5, "refVideoSec": 30, "brioiMagiUsd": 0.588, "poyoUsd": 0.4, "evolinkUsd": 1.9, "muapiUsd": 2.6, "higgsfieldUsd": 3.93 },
+    { "id": "15s-plus-15s-ref", "outputSec": 15, "refVideoSec": 15, "brioiMagiUsd": 1.764, "poyoUsd": 1.2, "evolinkUsd": 1.95, "muapiUsd": 2.55, "higgsfieldUsd": 11.79 },
+    { "id": "30s-standard", "outputSec": 30, "refVideoSec": 0, "brioiMagiUsd": 2.205, "poyoUsd": 2.4, "evolinkUsd": 2.4, "muapiUsd": 3.0, "higgsfieldUsd": 23.6 }
+  ]
+}
